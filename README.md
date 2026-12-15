@@ -14,7 +14,7 @@
 
 1. Download the ZIP and **extract all files** to a folder you can write to. Keep the subfolders alongside `BenzelDAW.exe`.
 2. Launch `BenzelDAW.exe` and select your audio device under **Adjusts → Audio**.
-3. Select a MIDI track, load **Andress Bass Vintage**, and turn on **QWERTY MIDI** to play using your computer keyboard.
+3. Select a MIDI track, load and Instrument, and turn on **QWERTY MIDI** to play using your computer keyboard.
 4. Enable **Draw pattern mode**, drag across an empty section of the track to create a clip, then double-click the clip to open it. Draw a few notes, press **Play**, and save your project with **Ctrl+S**.
 
 The `resources` folder includes user manuals in English and Spanish.
