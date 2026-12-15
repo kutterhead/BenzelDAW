@@ -1,0 +1,148 @@
+BenzelDAW Basic - End User License Agreement (EULA)
+Version 2.0 Basic | 15 December 2026
+Copyright (c) 2025-2026 Benzel Label. All rights reserved.
+
+1. Scope and ownership
+
+This agreement is between Benzel Label, an independent laboratory, and
+you, the individual or organization using BenzelDAW Basic ("Basic").
+It covers the Basic edition supplied with this agreement. By installing
+or using Basic, you agree to these terms. If you do not agree, do not
+install or use Basic.
+
+Benzel Label retains its rights in the application, documentation, artwork,
+branding and bundled creative assets. You receive a license to use them.
+No ownership, source code or trademark license is transferred. Section 5
+explains how third-party components are licensed.
+
+2. Free license
+
+Benzel Label grants you a free, non-exclusive, non-transferable license
+to install and use Basic on multiple computers you own or control for
+personal, educational, recreational, professional and commercial purposes.
+You may make installation copies and private backup copies. You may not
+sublicense Basic. This license has no expiration date or renewal requirement
+and continues unless terminated under section 10.
+
+3. Your music and the included creative assets
+
+You retain your rights in your original compositions, recordings and
+other creative work. You may release, stream, sell, license and monetize
+your productions without crediting Benzel Label or paying it royalties.
+
+You may use the included samples, sounds, instruments, presets and example
+projects to create your own productions, including commercial recordings.
+You may edit samples and sounds as part of that process. For example, you
+may sell a song that uses an included drum sample.
+
+You may not distribute or sell the included assets separately, in a sound
+library, in a preset pack or in another form that makes them available
+for reuse as standalone resources, even if modified. You may not publish
+an included example project as your own work.
+
+You are responsible for obtaining the rights needed for material you import
+or use from others, including samples, recordings and third-party outputs.
+
+4. Sharing and official distribution
+
+You may share official download links and publish or monetize tutorials,
+reviews and demonstrations, including screenshots and recordings of Basic.
+
+Official distribution channels
+https://www.benzellabel.com
+https://github.com/kutterhead/BenzelDAW
+
+Only Benzel Label or a distributor it authorizes in writing may distribute
+Basic. Without that authorization, you may not upload, mirror, share,
+resell, rent, lease or otherwise supply Basic to others. This includes
+the original ZIP, modified versions, software collections, file-sharing
+networks, third-party download sites and physical media.
+
+5. Third-party components
+
+Third-party software, libraries and models remain subject to their own
+licenses. Those terms govern the respective components and prevail over
+any conflicting restriction in this agreement. The commercial permissions
+in this agreement apply only to rights Benzel Label can grant.
+
+OpenAI releases Whisper code and model weights under the MIT License.
+For the copyright and permission notice, see
+resources/ThirdPartyLicenses/Whisper.txt in the distribution.
+Consult resources/ThirdPartyLicenses/ and the notices accompanying each
+component for other applicable terms. Keep applicable notices with any
+copies you are entitled to make or distribute under those licenses.
+
+6. Protection of the application
+
+Except as permitted by this agreement, applicable third-party licenses
+or mandatory law, you need prior written permission from Benzel Label to:
+
+- Copy, modify, adapt or create derivative versions of the application.
+- Remove or alter ownership notices, copyright notices or branding.
+- Bypass technical protection, activation or licensing measures.
+- Reverse engineer, decompile or disassemble the application.
+- Copy protected code, artwork, interface elements, documentation or
+  creative assets to build or market a clone.
+- Use Benzel Label's protected materials to train or fine-tune AI models.
+
+This section does not restrict independent development using unprotected
+ideas or principles. It preserves statutory rights to make necessary
+backups, observe, study or test the program and, where legally permitted,
+decompile it for interoperability.
+
+7. Offline use and privacy
+
+Basic works offline and requires no registration, user account or
+activation. Basic does not collect personal data or usage telemetry.
+Whisper transcription runs locally on your computer. Separately installed
+plugins and external websites have their own privacy practices.
+
+8. Updates, support and future editions
+
+Benzel Label may change its pricing, discontinue development or support,
+withdraw free downloads or release future versions for a fee. It makes
+no commitment to provide technical support, updates or free upgrades
+except where required by law. Future releases may have different terms.
+Any Pro edition will be licensed separately.
+
+These changes do not retroactively alter this agreement. You may continue
+to use a lawfully obtained copy of Basic free of charge under these terms
+even after free distribution ends.
+
+9. Warranties and liability
+
+Basic is provided "as is" to the fullest extent permitted by law. Benzel
+Label gives no additional warranty that Basic will be error-free, operate
+without interruption, work with every system or plugin, or meet a
+particular need. You are responsible for keeping current backups of your
+projects, recordings and other data.
+
+To the extent permitted by law, Benzel Label excludes liability for lost
+data or projects, lost profits, business interruption, problems caused by
+third-party plugins and indirect, special or consequential damages.
+Nothing in this agreement excludes or limits liability, warranties,
+remedies or consumer rights that applicable law makes mandatory.
+
+10. Termination
+
+This license ends automatically if you breach its terms, subject to any
+notice or opportunity to remedy the breach required by law. You must then
+stop using Basic and delete all copies of the application under your
+control, including backups. Termination does not affect your rights to
+keep, distribute or monetize music lawfully created before termination
+under section 3, or any separate rights under third-party licenses.
+Claims arising from earlier breaches remain unaffected.
+
+11. Governing law and jurisdiction
+
+Spanish law governs this agreement, subject to mandatory protections
+available to you under applicable law. Where a choice of court is legally
+effective, the courts of A Coruña, Spain, have jurisdiction. Otherwise,
+the courts designated by applicable law have jurisdiction. Consumers
+retain all mandatory rights to bring or defend claims in other courts.
+
+12. Contact
+
+Benzel Label
+Email: info@benzellabel.com
+Website: https://www.benzellabel.com
