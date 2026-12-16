@@ -8,7 +8,7 @@
 
 ![Audio and MIDI tracks arranged on the BenzelDAW timeline](images/arreglo.png)
 
-**BenzelDAW** is a digital audio workstation by **Benzel Label Studios**. Play a bass line on your computer keyboard, record a guitar part over it, and arrange the clips into a song. You can compose, record, and mix without enabling any AI services.
+**BenzelDAW** is a digital audio workstation by **Benzel Label Studios**. Play a MIDI intrument line on your computer keyboard, record a guitar part over it, and arrange the clips into a song. You can compose, record, and mix without enabling any AI services.
 
 ## Get started
 
