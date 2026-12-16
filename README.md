@@ -47,7 +47,6 @@ Route tracks through **16 buses and 2 sends**. Group your drums on one bus, shar
 
 - The BenzelDAW 2.0 Basic package for Windows does not include **BenzBrain**. Features that rely on this engine require a separate installation.
 - **ACE-Step** and **LM Server** require separate service setup.
-- Text-to-speech **(TTS)** and the license activation panel are disabled in this release.
 
 ## Terms of use
 
